@@ -1,2 +1,2 @@
 # pydriller
-Minimal quality fixture for pydriller on Python branch.
+Minimal quality fixture for pydriller on Python 3.6.
