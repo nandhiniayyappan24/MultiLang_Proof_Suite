@@ -1,2 +1,2 @@
 # pip-audit
-Minimal quality fixture for pip-audit on Python branch.
+Minimal quality fixture for pip-audit on Python 3.11.

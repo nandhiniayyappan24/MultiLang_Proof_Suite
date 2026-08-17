@@ -1,2 +1,2 @@
 # testmon
-Minimal quality fixture for testmon on Python branch.
+Minimal quality fixture for testmon on Python 3.11.
