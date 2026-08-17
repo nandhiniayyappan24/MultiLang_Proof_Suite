@@ -1,2 +1,2 @@
 # pylint
-Minimal quality fixture for pylint on Python branch.
+Minimal quality fixture for pylint on Python 3.8.
