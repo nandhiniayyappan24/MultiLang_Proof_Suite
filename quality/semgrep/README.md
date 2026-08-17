@@ -1,2 +1,2 @@
 # semgrep
-Minimal quality fixture for semgrep on Python branch.
+Minimal quality fixture for semgrep on Python 3.12.

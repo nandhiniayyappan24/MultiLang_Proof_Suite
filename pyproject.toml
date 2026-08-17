@@ -5,9 +5,9 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "sample_pkg"
 version = "0.1.0"
-description = "Minimal Python proof package"
+description = "Minimal Python 3.12 proof package"
 readme = "README.md"
-requires-python = ">=3.8"
+requires-python = ">=3.12,<3.13"
 dependencies = []
 
 [project.optional-dependencies]
