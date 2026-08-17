@@ -1,2 +1,2 @@
 # pytest
-Minimal quality fixture for pytest on Python branch.
+Minimal quality fixture for pytest on Python 3.10.

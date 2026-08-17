@@ -1,2 +1,2 @@
 # flake8
-Minimal quality fixture for flake8 on Python branch.
+Minimal quality fixture for flake8 on Python 3.10.

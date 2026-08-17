@@ -1,2 +1,2 @@
 # beniget
-Minimal quality fixture for beniget on Python branch.
+Minimal quality fixture for beniget on Python 3.10.
