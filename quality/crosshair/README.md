@@ -1,2 +1,2 @@
 # crosshair
-Minimal quality fixture for crosshair on Python branch.
+Minimal quality fixture for crosshair on Python 3.9.

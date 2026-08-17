@@ -1,2 +1,2 @@
 # diff-cover
-Minimal quality fixture for diff-cover on Python branch.
+Minimal quality fixture for diff-cover on Python 3.9.
