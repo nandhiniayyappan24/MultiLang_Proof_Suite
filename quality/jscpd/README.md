@@ -1,2 +1,2 @@
 # jscpd
-Minimal quality fixture for jscpd on Python branch.
+Minimal quality fixture for jscpd on Python 3.13.

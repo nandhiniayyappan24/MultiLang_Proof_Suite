@@ -1,2 +1,2 @@
 # bandit
-Minimal quality fixture for bandit on Python branch.
+Minimal quality fixture for bandit on Python 3.13.
